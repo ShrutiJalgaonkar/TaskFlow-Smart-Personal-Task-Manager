@@ -1,0 +1,26 @@
+#root {
+    min-height: 100vh;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.task-card {
+    transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
